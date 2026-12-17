@@ -1,0 +1,8 @@
+torch>=2.2,<3
+opencv-python>=4.8,<5
+numpy>=1.26,<3
+pillow>=10
+pandas>=2
+matplotlib>=3.8
+scikit-image>=0.22
+streamlit>=1.35

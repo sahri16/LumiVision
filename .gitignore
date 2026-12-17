@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+datasets/
+LOLdataset/
+checkpoints/
+*.pt
+.env
